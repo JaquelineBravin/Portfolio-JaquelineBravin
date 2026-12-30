@@ -1,21 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:wght@100;200;300;400;500;600;700&display=swap');
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  font-family: 'Google Sans Flex', sans-serif;
-  font-weight: 400;
-}
-
-html,
-body,
-#root {
-  min-height: 100%;
-  height: 100%;
-  background-color: #1a1a59;
-}
-
 h1,
 h3 {
   color: #8080b3;
@@ -37,28 +21,14 @@ p {
   padding-left: 10px;
 }
 
-a {
-  color: #8080b3;
-  text-decoration: underline;
-  margin-bottom: 20px;
-  font-size: 1.5rem;
-}
-
-.see-more {
-  color: #565695;
-  display: flex;
-  justify-content: flex-end;
-  align-items: flex-end;
-  margin: 0;
-}
-
 .home {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   width: 100%;
-  height: 100%;
+  background-color: #08081c;
+  min-height: 100vh;
 }
 
 .home-container {
@@ -69,7 +39,6 @@ a {
   justify-content: center;
   width: 90%;
   max-width: 1400px;
-  height: 70%;
 }
 
 .home-content {
@@ -89,26 +58,6 @@ a {
   margin-top: 20px;
   flex: 1 1 70%;
   min-width: 0;
-}
-
-.home-projects {
-  display: flex;
-  flex-direction: column;
-  flex: 1 1 40%;
-  min-width: 250px;
-  height: 100%;
-  justify-content: center;
-  align-items: center;
-}
-
-.home-projects-list {
-  background-color: #09093b;
-  padding: 40px 30px 30px 30px;
-  border-radius: 20px;
-  font-size: 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
 }
 
 .profile {
@@ -137,8 +86,7 @@ a {
     font-size: 2.25rem;
   }
 
-  p,
-  a {
+  p {
     font-size: 1.15rem;
   }
 
@@ -179,15 +127,5 @@ a {
 
   .home-bio {
     margin-top: 0;
-  }
-
-  .home-projects {
-    min-width: 0;
-    height: auto;
-    margin-top: 2rem;
-  }
-
-  .home-projects-list {
-    height: auto;
   }
 }

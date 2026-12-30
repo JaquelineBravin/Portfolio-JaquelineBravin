@@ -1,0 +1,35 @@
+.home-projects {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 40%;
+  min-width: 250px;
+  min-height: 100vh;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.home-projects-list {
+  background-color: #09093b;
+  padding: 40px 30px 30px 30px;
+  border-radius: 20px;
+  font-size: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.see-more {
+  color: #565695;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  margin: 0;
+}
+
+.home-projects-list a {
+  color: #8080b3;
+  text-decoration: underline;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}

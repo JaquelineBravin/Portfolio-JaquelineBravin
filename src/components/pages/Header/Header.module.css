@@ -1,0 +1,18 @@
+.header {
+  position: fixed;
+  background-color: #09093b;
+  border-radius: 40px;
+  height: 5%;
+  margin-inline: 30%;
+  margin-top: 2%;
+  left: 0;
+  right: 0;
+  top: 0;
+}
+
+.header a {
+  color: #8080b3;
+  text-decoration: underline;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
